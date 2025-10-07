@@ -1,60 +1,76 @@
-button{color: blueviolet;
+@import 'variables' ;
+@import 'mixin' ;
+
+button 
+{color: $color-violeta;
 border: 2px solid;
 display: block;
 margin: 0 auto;}
 
-.title{text-align: center;}
+.title
+{text-align: center;}
 
-.text{text-align: center;}
+.text
+{text-align: center;}
 
-p{text-align: center;}
+p
+{text-align: center;}
 
-h1{text-align: center;}
+h1
+{text-align: center;}
 
-.padre{background-color: hotpink;
+.padre
+{background-color:$color-rosa;
 width: 500px;
 padding: 20px;
 margin: 40px auto;}
 
-.hijo{height: 40px;
+.hijo
+{height: 40px;
 margin: 10px;
 border: solid 1px;
 background-color: aliceblue;
 align-items: center;
 font-size: 30px;}
 
-input{margin: 0 auto;
+input
+{margin: 0 auto;
 display: block;
 height: 25px;
 width: 200px;}
 
-label{display: block;
+label
+{display: block;
 text-align: center;}
 
-ul{text-align: center;
+ul
+{text-align: center;
 list-style: none;}
 
-li{margin-bottom: 10px;}
+li
+{margin-bottom: 10px;}
 
-.text4{font-size: 20px;
-}
+.text4
+{font-size: 20px;}
 
-.contenedor{border: 3px solid;
+.contenedor
+{border: 3px solid;
 width: 500px;
 height: 300px;
 box-sizing: border-box;
 margin: 40px auto;
 text-align: center;}
 
-.grid-container{display: grid;
+.grid-container
+{display: grid;
 grid-template-columns: repeat(2,200px);
 gap: 20px;
 height: 100vh;
 justify-content: center;
-align-items: center;
-}
+align-items: center;}
 
-.grid-item {padding: 20px;
+.grid-item 
+{padding: 20px;
 border: 1px solid;
 border-radius: 10px;
 display: grid;
@@ -62,9 +78,9 @@ align-items: center;
 text-align: center;
 height: 300px;}
 
-.button{padding: 10px 20px;
+.button
+{padding: 10px 20px;
 border-radius: 5px;
 margin-top: 20px;}
 
 h2{text-align: center;}
-
